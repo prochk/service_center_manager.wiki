@@ -1,6 +1,7 @@
-* # 1 [ldfsnfd](https://github.com/prochk/service_center_manager/wiki/Analytics-model)
-* # 2
-## 2.3
-* 3
-## 3.1
-## 3.2
+# Manager overview
+    ## [Functional requirements](https://github.com/prochk/service_center_manager/wiki/Functional-requirements)
+    ## [Non-functional requirements](https://github.com/prochk/service_center_manager/wiki/Non-functional-requirements)
+    ## [Architecture](https://github.com/prochk/service_center_manager/wiki/Architecture)
+# Models
+    ## [Data model](https://github.com/prochk/service_center_manager/wiki/Data-model)
+    ## [Analytics model](https://github.com/prochk/service_center_manager/wiki/Analytics-model)
