@@ -1,5 +1,5 @@
 # Manager overview
-    ## [Functional requirements](https://github.com/prochk/service_center_manager/wiki/Functional-requirements)
+     [Functional requirements](https://github.com/prochk/service_center_manager/wiki/Functional-requirements)
     ## [Non-functional requirements](https://github.com/prochk/service_center_manager/wiki/Non-functional-requirements)
     ## [Architecture](https://github.com/prochk/service_center_manager/wiki/Architecture)
 # Models
