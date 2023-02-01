@@ -1,1 +1,1 @@
-Welcome to the service_center_manager wiki!
+Welcome to the "Service center manager" wiki!
