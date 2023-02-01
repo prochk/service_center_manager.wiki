@@ -12,6 +12,7 @@ npm install \
   @opentelemetry/instrumentation
 
 Дальше був створений окремий файл instrumentation.js в якому проводиться уся ініціалізація
+
 const otel = require('@opentelemetry/api')
 const {
     MeterProvider,
