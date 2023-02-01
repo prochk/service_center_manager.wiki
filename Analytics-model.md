@@ -61,6 +61,7 @@ const succeededOrdersCounter = myMeter.createCounter('events.counter');
 const deletedOrdersCounter = myMeter.createCounter('events.counter');
 
 // приклад збору показників
+
 createdOrdersCounter.add(1);    // використовується в функції createOrder(order)
 succeededOrdersCounter.add(1);  // використовується в функції changeOrderStatus(statuses.COMPLETED)
 deletedOrdersCounter.add(1);    // використовується в функції deleteOrder(id)
