@@ -5,4 +5,4 @@
 
 ## Use case діаграма
 
-![Use case diagram](https://github.com/prochk/service_center_manager/blob/main/Use_case_diagram.png)
+![use case diagram](https://github.com/prochk/service_center_manager/blob/main/use_case_diagram.png)
