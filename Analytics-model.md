@@ -3,6 +3,7 @@
 
 ## Ініціалізація Метрики
 Для того, щоб розпочати використовувати засоби метрики OpenTelemetry, необхідно встановити всі необхідні пакети
+
 npm install \
   @opentelemetry/api \
   @opentelemetry/resources \
@@ -49,6 +50,8 @@ const myMeter = otel.metrics.getMeter(
   'my-service-meter'
 );
 
+
+
 ## Збір даних
 В мому застосунку збираються такі дані:
 * кількість створених замовлень
@@ -60,10 +63,12 @@ const createdOrdersCounter = myMeter.createCounter('events.counter');
 const succeededOrdersCounter = myMeter.createCounter('events.counter');
 const deletedOrdersCounter = myMeter.createCounter('events.counter');
 
+
 // приклад збору показників
 
 createdOrdersCounter.add(1);    // використовується в функції createOrder(order)
 succeededOrdersCounter.add(1);  // використовується в функції changeOrderStatus(statuses.COMPLETED)
 deletedOrdersCounter.add(1);    // використовується в функції deleteOrder(id)
+
 
 Дані зібрані таким чином можна вигружати в Jaeger де в свою чергу можна проводити їх візуальний аналіз.
